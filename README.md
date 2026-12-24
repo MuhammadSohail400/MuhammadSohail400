@@ -8,7 +8,7 @@
 
 Karachi, Pakistan · BS Computer Science @ MAJU
 
-[Portfolio](https://m-sohailg-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/muhammad-sohail-a15a38248) · [Email](mailto:msohailg211@gmail.com) · [LeetCode](https://leetcode.com/u/iyrw5H02VT/)
+[Portfolio]([https://m-sohailg-portfolio.netlify.app/](https://muhammadsohail400.github.io/muhammad-sohail-portfolio/)) · [LinkedIn](https://www.linkedin.com/in/muhammad-sohail-a15a38248) · [Email](mailto:msohailg211@gmail.com) · [LeetCode](https://leetcode.com/u/iyrw5H02VT/)
 
 <br/>
 
