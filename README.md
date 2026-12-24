@@ -1,10 +1,10 @@
-<div align="center">
+ <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112B3C,100:22D3EE&height=200&section=header&text=Muhammad%20Sohail&fontSize=48&fontColor=FFFFFF&fontAlignY=38" alt="Muhammad Sohail" />
 
-### AI-Assisted Full-Stack Developer · AI Automation
+### Aspiring AI Engineer | Full-Stack Developer
 
-**Building web applications. Connecting workflows. Growing into AI-powered engineering.**
+**Building intelligent applications, AI-powered systems, and practical automation solutions.**
 
 Karachi, Pakistan · BS Computer Science @ MAJU
 
@@ -12,131 +12,178 @@ Karachi, Pakistan · BS Computer Science @ MAJU
 
 <br/>
 
-**Open to full-stack, backend & AI automation internships**
+**Open to AI Engineering, Software Development & Full-Stack Internships**
 
 </div>
 
 ---
 
-## 👋 About me
+## 👋 About Me
 
-I'm **Muhammad Sohail**, a full-stack developer with a strong interest in **backend engineering and business automation**. I enjoy connecting interfaces, APIs, and databases to turn an idea into a working application.
+Hi, I'm **Muhammad Sohail**, a Computer Science undergraduate and aspiring **AI Engineer** with a background in full-stack web development.
 
-During my internship at **MSN Academy × Novik Edge**, I contributed to a Learning Management System across backend architecture, authentication, authorization, database integration, and frontend features.
+I enjoy building applications, designing backend systems, integrating APIs, and exploring how Artificial Intelligence can solve real-world problems.
 
-I use **ChatGPT, Claude, Gemini, and Antigravity** to support development, with code review, testing, and understanding as part of the process. I'm also building practical automation skills with **n8n, webhooks, and APIs**.
+During my internship at **MSN Academy × Novik Edge**, I contributed to a Learning Management System, working across frontend development, backend architecture, authentication, authorization, and database integration.
 
-> **My direction:** Become an AI-Powered Full-Stack Engineer who builds useful applications and the intelligent workflows behind them.
+My current learning journey focuses on:
 
-## 🚀 Selected work
+- Python and AI Engineering fundamentals.
+- Machine Learning and Generative AI.
+- LLM integrations, prompt engineering, and AI agents.
+- Retrieval-Augmented Generation (RAG).
+- AI automation using n8n, APIs, and webhooks.
+- Building and deploying production-oriented AI applications.
+
+I use AI development tools such as ChatGPT, Claude, and Gemini to support coding, debugging, research, and learning while focusing on understanding and validating the generated code.
+
+> **My Goal:** Become an AI Engineer capable of building intelligent applications, LLM-powered systems, RAG solutions, and AI automation products.
+
+## 🚀 Featured Projects
 
 ### 🎓 MSN Academy — Learning Management System
 
-An internship project connecting course and content management with authenticated application workflows.
+Full-stack Learning Management System developed during my internship at MSN Academy × Novik Edge.
 
-- **My contribution:** Full-stack features, modular REST APIs, authentication, authorization, and database integration.
-- **Engineering practice:** Git/GitHub collaboration, API integration, debugging, and Postman testing.
+- Full-stack development across frontend and backend.
+- Modular REST API architecture.
+- Authentication and role-based authorization.
+- MongoDB Atlas integration.
+- JWT authentication and Google OAuth.
+- Course and content management.
+- Payment options including bank transfer.
 
-[Explore the live app ↗](https://msn-academy-nine.vercel.app/)
+**Technologies:** React · Node.js · MongoDB · REST APIs · JWT
 
-### 💼 HireFlow — Recruitment Platform
+[Live Application](https://msn-academy-nine.vercel.app/)
 
-A full-stack platform for candidate and recruiter workflows.
+### 🛒 ASORA — Full-Stack E-Commerce Web Application
 
-- **Features:** Job discovery, filtering, saved jobs, and application tracking.
-- **Backend focus:** Modular NestJS APIs, JWT authentication, refresh-token rotation, RBAC, and ownership guards.
-- **Stack:** React · NestJS · TypeScript · MongoDB · Mongoose · Tailwind CSS
+A streetwear e-commerce project demonstrating full-stack web application development.
 
-[View source ↗](https://github.com/MuhammadSohail400/hireflow) · [Live demo ↗](https://hireflow-jobs.netlify.app/)
+- E-commerce interface and shopping experience.
+- Full-stack application development.
+- Modern responsive frontend.
+- Backend and database engineering.
 
-### 🛒 ShopSmart — E-Commerce Platform
+**Technologies:** Next.js · Node.js · PostgreSQL
 
-A single-vendor commerce project covering customer and admin workflows.
+[Live Demo](https://asora-streetwear.netlify.app/)
 
-- **Features:** Product, category, cart, and order management.
-- **Backend focus:** Authentication, RBAC, PostgreSQL/Prisma, Redis caching, API documentation, and Dockerized services.
-- **Stack:** Next.js · TypeScript · Node.js · Express / NestJS · PostgreSQL · Prisma
+### 💼 University Job Board
 
-[View source ↗](https://github.com/MuhammadSohail400/shopsmart-ecommerce)
+A full-stack university Software Engineering project built with Next.js.
 
-## 🛠️ Development toolkit
+- Full-stack web application development.
+- Modern Next.js architecture.
+- Practical software engineering and project collaboration.
+
+**Technologies:** Next.js · React · TypeScript
+
+[Live Application](https://job-board-uzair-sepia.vercel.app/)
+
+## 🧠 AI Engineering Learning Journey
+
+I'm transitioning from traditional full-stack development toward AI Engineering by learning how to build, integrate, and deploy intelligent systems.
+
+| Area | Current learning direction |
+|---|---|
+| Python | Python for AI Engineering |
+| Machine Learning | ML fundamentals and model development |
+| Generative AI | LLM fundamentals and prompt engineering |
+| LLM Engineering | Structured outputs, tool calling, and API integration |
+| RAG | Document processing, embeddings, and vector databases |
+| AI Agents | Tool-using agents and intelligent workflows |
+| AI Automation | n8n, APIs, webhooks, and workflow orchestration |
+| Backend | FastAPI, REST APIs, and deployment |
+
+### 🔬 Current AI Engineering Projects
+
+**RAG Document Processing Engine**
+
+- PDF, DOCX, and TXT document loaders.
+- Document processing and text extraction.
+- Building toward chunking, embeddings, retrieval, and RAG pipelines.
+
+**AI Automation Projects — Learning & Development**
+
+- AI Job Application Assistant.
+- AI E-Commerce Support Agent.
+- LMS workflow automation.
+
+## 🛠️ Technology Stack
+
+### Full-Stack Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,nestjs,tailwind&perline=8&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Node.js, Express, NestJS and Tailwind CSS" />
-<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,redis,docker,git,github,postman&perline=8&theme=dark" alt="PostgreSQL, MongoDB, Prisma, Redis, Docker, Git, GitHub and Postman" />
+<img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,express,nestjs,fastapi,tailwind&perline=10&theme=dark" alt="Programming and web development technologies" />
 </p>
 
-| Area | Technologies & practices |
-| --- | --- |
-| **Frontend** | React, Next.js, Tailwind CSS, Vite |
-| **Backend** | Node.js, Express, NestJS, REST APIs, JWT, RBAC |
-| **Data** | PostgreSQL, MongoDB, Prisma, Mongoose |
-| **Engineering tools** | Git, GitHub, Postman; strengthening Redis and Docker skills |
-| **Automation practice** | n8n, webhooks, HTTP requests, conditions, JavaScript transformations |
-| **AI-assisted development** | ChatGPT, Claude, Gemini, Antigravity |
+### Databases & Engineering Tools
 
-## 🎯 Current focus & next steps
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,prisma,redis,docker,git,github,postman,vscode&perline=9&theme=dark" alt="Databases and development tools" />
+</p>
 
-My learning path combines software engineering with practical AI automation.
+### AI & Automation
 
-| Focus | What I'm building toward |
-| --- | --- |
-| **AI-assisted full-stack development** | Better application architecture, implementation, code review, and testing |
-| **Advanced n8n** | Sub-workflows, reusable workflows, retries, error recovery, and deployment |
-| **Make** | Scenario design, service integrations, and business process automation |
-| **LLM integrations & AI agents** | Structured outputs, tool calling, memory, and API-connected agents |
-| **RAG & knowledge assistants** | Embeddings, vector databases, and document-based retrieval |
-| **Backend reliability** | Database design, validation, API security, Redis, Docker, and testing |
+- Python and FastAPI.
+- LLM API integration.
+- RAG architecture and document processing.
+- n8n workflow automation.
+- Webhooks and API integrations.
+- AI-assisted development with ChatGPT, Claude, and Gemini.
 
-**Practicing now:** n8n fundamentals, APIs, webhooks, and data transformation.  
-**Next:** Advanced automation, Make, LLM integrations, AI agents, and RAG.
+## 💼 Professional Experience
 
-## 🤖 Automation project roadmap
+**Full-Stack Developer Intern — MSN Academy × Novik Edge**
 
-Planned projects connecting my full-stack background with AI and workflow automation.
-
-| Project | Intended outcome |
-| --- | --- |
-| **AI Job Application Assistant** | Organize listings, match requirements to a profile, draft tailored applications, and track progress—with review before sending |
-| **AI E-Commerce Support Agent** | Answer product questions, retrieve authorized order details, and hand off unresolved requests |
-| **MSN LMS Automation** | Connect enrollment events to notifications, learning reminders, and progress summaries |
-
-## 💼 Experience
-
-**Full-Stack Developer Intern · MSN Academy × Novik Edge**  
 July – September 2026 · Remote
 
-- Contributed to an LMS across frontend features, backend APIs, and database workflows.
-- Led backend work involving modular architecture, authentication, authorization, and validation.
-- Implemented course and content management functionality.
-- Used Git/GitHub for collaboration and Postman for API testing and debugging.
+- Contributed to a Learning Management System across frontend and backend development.
+- Worked on modular backend architecture and REST APIs.
+- Implemented authentication and authorization functionality.
+- Integrated MongoDB Atlas and application workflows.
+- Developed course and content management functionality.
+- Collaborated through Git/GitHub and tested APIs using Postman.
 
-<details>
-<summary><strong>🧩 Problem solving & fundamentals</strong></summary>
+## 🎯 Current Focus
 
-<br/>
+My priority is developing practical AI Engineering skills while strengthening my software engineering foundations.
 
-I practice data structures and algorithms alongside project work.
+| Priority | Learning goals |
+|---|---|
+| 01 | Python for AI Engineering |
+| 02 | Machine Learning fundamentals |
+| 03 | FastAPI and AI backend development |
+| 04 | LLM integration and prompt engineering |
+| 05 | RAG and vector databases |
+| 06 | AI agents and tool calling |
+| 07 | Production-ready AI applications |
 
-**Focus areas:** Arrays, strings, hash maps, two pointers, sliding window, binary search, and linked lists.
+## 📚 Problem Solving
 
-[My LeetCode profile ↗](https://leetcode.com/u/iyrw5H02VT/)
+I practice Data Structures and Algorithms alongside my development work.
 
-</details>
+**Topics:** Arrays, Strings, Hash Maps, Two Pointers, Sliding Window, Binary Search, and Linked Lists.
+
+[My LeetCode Profile](https://leetcode.com/u/iyrw5H02VT/)
 
 ---
 
 <div align="center">
 
-### Let's build something useful.
+### Let's Build Something Intelligent 🚀
 
-I'm interested in internships and collaborative projects involving  
-**full-stack applications, backend systems, and AI automation.**
+Interested in collaborating on:
+
+**AI Engineering · LLM Applications · RAG Systems · Full-Stack Development · AI Automation**
 
 [Portfolio](https://m-sohailg-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/muhammad-sohail-a15a38248) · [Email](mailto:msohailg211@gmail.com)
 
-<sub>Full-stack foundations. Practical automation. A future in AI-powered engineering.</sub>
+<br/>
+
+*Building software today. Engineering intelligent systems for tomorrow.*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112B3C,100:22D3EE&height=100&section=footer" alt="" />
 
